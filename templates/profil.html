@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% block title %}
+Badatel
+{% endblock %}
+
+{% block content %}
+
+<section class="card">
+	<h2>Badatel</h2>
+	<hr>
+	<h3>{{ uzivatel.jmeno }}</h3>
+	<p>Účastník digitální badatelské výpravy</p>
+</section>
+
+<section class="card">
+	<h3>Výprava</h3>
+	<p>Střet u Žernova</p>
+</section>
+
+<section class="card">
+	<h3>Postup badatele</h3>
+	<div class="progress">
+		<div
+			class="progress-bar"
+			style="width: {{ procenta }}%;">
+		</div>
+	</div>
+
+	<p><strong>{{ uzivatel.nalezeno }}</strong>z<strong>20</strong>nalezených záznamů</p>
+</section>
+
+<section class="card">
+	<h3>Vojenská hodnost</h3>
+	<div class="rank">
+		{{ hodnost }}
+	</div>
+</section>
+
+<section class="card">
+	<h3>Úspěchy</h3>
+	<div class="achievements">
+	{% for achievement in achievementy %}
+		<div class="achievement">
+			{% if achievement.id in odemcene %}
+
+				<img
+					src="/static/img/achievementy/{{ achievement.ikona }}"
+					alt="{{ achievement.nazev }}">
+				<p>{{ achievement.nazev }}</p>
+
+			{% else %}
+				<img
+					src="/static/img/locked.png"
+					alt="Zamčeno">
+				<p>????</p>
+
+			{% endif %}
+		</div>
+		{% endfor %}
+	</div>
+</section>
+{% endblock %}

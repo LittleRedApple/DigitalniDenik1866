@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+	<meta charset="UTF-8">
+	<title>{% block title %}{% endblock %}</title>
+	<link rel="stylesheet" href="/static/css/style.css">
+	<link rel="stylesheet" href="/static/css/profil.css">
+</head>
+
+<body>
+	<div class="container">
+
+        <header>
+            <h1>Deník</h1>
+            <p>Digitální naučná stezka • Prusko-rakouská válka 1866</p>
+            <hr>
+        </header>
+
+        <main>
+            {% block content %}
+            {% endblock %}
+        </main>
+
+        <footer>
+            <hr><p>Digitální stezka | 2026</p>
+        </footer>
+
+	</div>
+
+</body>
+
+</html>

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}
+Přihlášení
+{% endblock %}
+{% block content %}
+
+<div class="login-box">
+    <h1>Digitální deník badatele</h1>
+    <form action="/login" method="post">
+
+    <input
+    type="text"
+    name="jmeno"
+    placeholder="Jméno badatele"
+    required>
+
+    <input
+    type="text"
+    name="kod"
+    placeholder="Kód výpravy"
+    required>
+
+    <button>Připojit se</button>
+    </form>
+    {% if chyba %}
+    <p class="error">
+    {{ chyba }}
+    </p>
+    {% endif %}
+</div>
+
+{% endblock %}

@@ -1,0 +1,123 @@
+body{
+    background: url("/static/img/kuze.jpg");
+    font-family:Georgia, serif;
+    color:#2f2b28;
+}
+
+.container{
+    width:900px;
+    margin:40px auto;
+    background:#faf7ef;
+    padding:40px;
+    border:1px solid #bfae87;
+}
+
+header{
+    text-align:center;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+header p{
+    color:#666;
+}
+
+.menu{
+    margin-top:40px;
+}
+
+.button{
+    display:block;
+    margin:20px 0;
+    padding:18px;
+    background:#d8c9a3;
+    color:black;
+    text-decoration:none;
+    border:1px solid #8b7b56;
+}
+
+.button:hover{
+    background:#cbb98f;
+}
+
+table{
+    margin-top:30px;
+    border-collapse:collapse;
+}
+
+td{
+    padding:12px 25px;
+    border-bottom:1px solid #bbb;
+}
+
+footer{
+    margin-top:40px;
+    text-align:center;
+    color:#666;
+}
+.progress{
+    width:100%;
+    height:24px;
+    background:#ddd;
+    border:1px solid #888;
+    margin-top:10px;
+}
+
+.progress-bar{
+    height:100%;
+    background:#8d6e63;
+}
+
+/* ===========================
+   ZÁZNAMY
+=========================== */
+
+.record{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    text-decoration:none;
+    color:#2a1c0f;
+}
+
+.record-icon{
+    width:55px;
+    height:55px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:2rem;
+    flex-shrink:0;
+}
+
+.record-info{
+    flex:1;
+}
+
+.record-info h3{
+    margin:0;
+    border:none;
+    padding:0;
+    font-size:1.15rem;
+    text-transform:none;
+}
+
+.record-info p{
+    margin-top:5px;
+    font-size:.95rem;
+    color:#4b3b2b;
+}
+
+.record:hover{
+    opacity:.8;
+}
+
+.card{
+    transition:.2s;
+}
+
+.card:hover{
+    transform:translateY(-2px);
+}

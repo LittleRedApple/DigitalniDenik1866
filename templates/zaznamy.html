@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block title %}
+Záznamy
+{% endblock %}
+
+{% block content %}
+
+<section class="card">
+
+	<h2>Záznamy</h2>
+
+	{% if zaznamy %}
+
+	{% for nalezene in zaznamy %}
+
+	<a class="record" href="/zaznam/{{ nalezene.zaznam.id }}">
+	
+		<div class="record-icon">
+	
+			{% if nalezene.zaznam.typ == "dopis" %}
+			{% elif nalezene.zaznam.typ == "fotografie" %}
+			{% elif nalezene.zaznam.typ == "mapa" %}
+			{% elif nalezene.zaznam.typ == "zapisnik" %}
+			{% else %}
+			{% endif %}
+	
+		</div>
+	
+		<div class="record-info">
+			<h3>{{ nalezene.zaznam.nazev }}</h3>
+			<p>{{ nalezene.datum_nalezeni }}</p>
+		</div>
+	
+	</a>
+	<hr>
+	{% endfor %}
+	{% else %}
+		<p>Zatím nemáš žádné nalezené záznamy.</p>
+	{% endif %}
+</section>
+{% endblock %}

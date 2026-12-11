@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block title %}
+Digitální deník
+{% endblock %}
+
+{% block content %}
+
+<h2 style="font-family: 'Courier New', Courier, monospace;">Majitel zápisníku:</h2> <h2 style="font-size: 80px;">{{ uzivatel.jmeno }}</h2>
+
+<h2>Zde jsou mé zápisky a postup</h2>
+
+<div class="menu">
+
+	<a href="/qr" class="button">
+		TEST_QR
+	</a>
+
+	<a href="/zaznamy" class="button">
+		ZÁZNAMY
+	</a>
+
+	<a href="/profil" class="button">
+		BADATEL
+	</a>
+
+	<a href="/stezka" class="button">
+		Informace o stezce
+	</a>
+</div>
+
+{% endblock %}

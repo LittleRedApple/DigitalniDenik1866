@@ -1,5 +1,5 @@
 body{
-    background: url("/static/img/kuze.jpg");
+    background: url("/static/img/kuze.png");
     font-family:Georgia, serif;
     color:#2f2b28;
 }
@@ -39,6 +39,19 @@ header p{
 }
 
 .button:hover{
+    background:#cbb98f;
+}
+
+.back-button{
+    padding:10px 16px;
+    background:#d8c9a3;
+    color:#2f2b28;
+    border:1px solid #8b7b56;
+    font:inherit;
+    cursor:pointer;
+}
+
+.back-button:hover{
     background:#cbb98f;
 }
 

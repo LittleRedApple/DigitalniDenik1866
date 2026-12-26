@@ -22,7 +22,7 @@ from models import Achievement
 
 achievementy = [
 
-	("První stopa","Najdi první dokument","uspJedna.png"),
+	("První stopa","Najdi první dokument","prvni_stopa.png"),
 
 	("Kurýr","Najdi první dopis","kuryr.png"),
 

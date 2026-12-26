@@ -12,6 +12,9 @@
 	<p>{{ zaznam.datum }}</p>
 	<hr>
 	<p style="white-space: pre-line;">{{ zaznam.text }}</p>
+	{% if zaznam.obrazek %}
+		<img src="{{ zaznam.obrazek }}" alt="{{ zaznam.nazev }}">
+	{% endif %}
 
 </section>
 

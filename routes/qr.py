@@ -30,6 +30,8 @@ def odemknout(
     db: Session = Depends(get_db)
 ):
 
+    kod = kod.strip().upper()
+
     uzivatel_id = request.cookies.get("uzivatel_id")
 
     if uzivatel_id is None:

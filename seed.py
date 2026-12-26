@@ -55,19 +55,12 @@ achievementy = [
 ]
 
 for nazev,popis,ikona in achievementy:
-
 	db.add(
-
 		Achievement(
-
 			nazev=nazev,
-
 			popis=popis,
-
 			ikona=ikona
-
 		)
-
 	)
 
 db.commit()
@@ -102,7 +95,7 @@ zaznamy = [
 		nazev="Mapa bojiště",
 		typ="mapa",
 		datum="27. června 1866",
-		text="Mapa zachycuje rozmístění rakouských a pruských vojsk."
+		obrazek="/static/img/zaznamy/MapaBojiste.png"
 	)
 
 ]
